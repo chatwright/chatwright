@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 # Idea: Exploration to regression
@@ -418,4 +418,4 @@ fails, with a readable reason, when the flow is genuinely broken.
   safe; the proposal is more useful, and both need the origin field either way.
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

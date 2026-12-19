@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specifying
 ---
 
@@ -149,4 +149,4 @@ is read-only and opt-in; opening captured evidence never contacts the database.
   immutable DataTug project URL and digest after saved queries stabilize?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

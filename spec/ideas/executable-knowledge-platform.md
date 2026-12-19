@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -207,4 +207,7 @@ runtime internals, platform emulation fidelity in TypeScript, the bot
 protocol envelope details, recording/replay in the browser, the testing
 surface, the portable scenario format, search, and the federation API.
 
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
+
+---
+*This document follows the https://specscore.org/idea-specification*

@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Specifying
 ---
 
@@ -245,4 +245,4 @@ accepted proposals, trace events, milestones and TugQL assertion evidence.
 - When should a successful exploratory path be proposed as a scripted scenario?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

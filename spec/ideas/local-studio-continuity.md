@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Draft
 ---
 
@@ -173,4 +173,4 @@ evidence without exposing raw platform or domain IDs to the acting AI.
   so a developer always knows when a browser tab is connected?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*

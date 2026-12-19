@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Approved
 ---
 
@@ -136,4 +136,4 @@ pinned consumers (sneat-bots, sneat-go) migrate on their own next bump.
   engines exist — formats/ or a dedicated conformance/ tree?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
