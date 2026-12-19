@@ -1,11 +1,11 @@
 ---
-format: https://specscore.md/feature-specification
+format: https://specscore.org/feature-specification
 status: Draft
 ---
 
 # Feature: Autonomous Exploration
 
-> [SpecScore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=request-change) |
+> [SpecsCore.**Studio**](https://specscore.studio): | [Explore](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=explore) | [Edit](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=edit) | [Ask question](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=ask) | [Request change](https://specscore.studio/app/github.com/chatwright/chatwright/spec/features/chatwright/goal-driven-ai-testing/autonomous-exploration?op=request-change) |
 
 **Status:** Draft
 **MVP Priority:** #1
@@ -63,4 +63,4 @@ And the campaign stops with `no_progress` if recovery fails
 - How should model uncertainty be retained without private chain-of-thought?
 
 ---
-*This document follows the https://specscore.md/feature-specification*
+*This document follows the https://specscore.org/feature-specification*

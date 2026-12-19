@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/plan-specification
+format: https://specscore.org/plan-specification
 status: Executing
 ---
 
@@ -722,4 +722,4 @@ merge to a default branch, deploy or release without explicit user authorisation
   committed `chatwrite/` module and aligned its module path with that directory.
 
 ---
-*This document follows the https://specscore.md/plan-specification*
+*This document follows the https://specscore.org/plan-specification*

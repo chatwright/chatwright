@@ -38,7 +38,7 @@ starting points for exercising a change.
 
 ## Where the specification lives
 
-Chatwright is specified with [SpecScore](https://specscore.md) under
+Chatwright is specified with [SpecScore](https://specscore.org) under
 [`spec/`](spec/README.md):
 
 - [`spec/ideas/`](spec/ideas/README.md) — product thesis and MVP boundary.

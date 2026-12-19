@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/ideas-index-specification
+format: https://specscore.org/ideas-index-specification
 ---
 
 # Ideas
@@ -40,4 +40,4 @@ format: https://specscore.md/ideas-index-specification
 None at this time.
 
 ---
-*This document follows the https://specscore.md/ideas-index-specification*
+*This document follows the https://specscore.org/ideas-index-specification*

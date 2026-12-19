@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/decision-specification
+format: https://specscore.org/decision-specification
 status: Superseded
 ---
 
@@ -84,4 +84,4 @@ development stack, including Studio, under Apache-2.0 and moves the potentially
 proprietary commercial boundary to optional operated Cloud services.
 
 ---
-*This document follows the https://specscore.md/decision-specification*
+*This document follows the https://specscore.org/decision-specification*

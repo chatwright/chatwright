@@ -1,5 +1,5 @@
 ---
-format: https://specscore.md/idea-specification
+format: https://specscore.org/idea-specification
 status: Implementing
 ---
 
@@ -154,4 +154,4 @@ item above is production-ready.
 - Which Marketplace asset should validate the extension and trust model first?
 
 ---
-*This document follows the https://specscore.md/idea-specification*
+*This document follows the https://specscore.org/idea-specification*
